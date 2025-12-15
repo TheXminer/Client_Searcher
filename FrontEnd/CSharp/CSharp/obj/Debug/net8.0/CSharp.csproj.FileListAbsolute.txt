@@ -1,0 +1,17 @@
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\CSharp.exe
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\CSharp.deps.json
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\CSharp.runtimeconfig.json
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\CSharp.dll
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\CSharp.pdb
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.csproj.AssemblyReference.cache
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.AssemblyInfoInputs.cache
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.AssemblyInfo.cs
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.csproj.CoreCompileInputs.cache
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.csproj.Up2Date
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.dll
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\refint\CSharp.dll
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.pdb
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\CSharp.genruntimeconfig.cache
+D:\Education\4 course\Coursework\FrontEnd\CSharp\CSharp\obj\Debug\net8.0\ref\CSharp.dll

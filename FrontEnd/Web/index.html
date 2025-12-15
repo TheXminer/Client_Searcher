@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Файловий API Інтерфейс</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<div class="container">
+    <h1>Файловий API Інтерфейс</h1>
+
+    <div class="section" id="addFileSection">
+        <h3>Додати Файл (POST /addfile)</h3>
+        <label for="addFileInput">Текст файлу (JSON Payload):</label>
+        <textarea id="addFileInput" rows="5" placeholder='Введіть JSON, наприклад: {"filename": "my_doc.txt", "content": "Це вміст файлу."}'></textarea>
+        <button onclick="handleAddFile()">Додати Файл</button>
+        <div class="response-container">
+            <h4>Відповідь:</h4>
+            <div id="addFileResponse">Очікування дії...</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Пошук Фрази (GET /search)</h3>
+        <label for="searchInput">Фраза для пошуку:</label>
+        <input type="text" id="searchInput" placeholder="Введіть фразу, наприклад: вміст файлу">
+        <button onclick="handleSearch()">Шукати</button>
+        <div class="response-container">
+            <h4>Відповідь:</h4>
+            <div id="searchResponse">Очікування дії...</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>Отримати Файл (GET /file)</h3>
+        <label for="getFileInput">Ім'я файлу:</label>
+        <input type="text" id="getFileInput" placeholder="Введіть ім'я файлу, наприклад: my_doc.txt">
+        <button onclick="handleGetFile()">Отримати Файл</button>
+        <div class="response-container">
+            <h4>Відповідь:</h4>
+            <div id="getFileResponse">Очікування дії...</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
